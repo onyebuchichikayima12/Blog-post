@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#8080801e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 95vw;
+    height: full;
+}
+
+main{
+    width: 900px;
+    background-color: white;
+    padding: 50px;
+}
+
+header{
+    background-color: #EEEEEE;
+    padding: 20px;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+article{
+    line-height: 20px;
+}
+
+img{
+    width: 800px;
+}
+footer{
+    background-color: #2C3E50;
+    height: 100px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: full;
+}
